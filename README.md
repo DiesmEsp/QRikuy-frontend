@@ -1,0 +1,1 @@
+# QRikuy-frontend
